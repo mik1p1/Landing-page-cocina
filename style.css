@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "TikTok Sans", sans-serif;
+    background-image: url('https://wallpaperbat.com/img/320792-food-art-wallpaper-top-free-food-art-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: brightness(0.8);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: linear-gradient(
+        135deg,
+        rgba(230, 222, 221, 0.28),
+        rgba(27, 18, 15, 0.28)
+    );
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0 0 12px 12px;
+    flex-wrap: wrap; 
+}
+
+.navbar a,
+.navbar-title {
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    font-weight: 500;
+}
+
+.navbar-link:hover {
+    transform: translateY(-2px);
+    opacity: 1;
+    color: rgb(168, 168, 168)
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-family: "Lugrasimo", cursive;
+    font-weight: 400;
+    font-size: clamp(18px, 1.5vw, 22px); 
+    flex: 1 1 auto; 
+    justify-content: flex-start;
+}
+
+.navbar-logo {
+    width: 60px;
+    height: 60px;
+}
+
+
+.navbar-right {
+    display: flex;
+    gap: 20px;
+    font-size: clamp(18px, 1.5vw, 23px);
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    flex-wrap: wrap; 
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+    font-weight: 500;
+    position: relative;
+    transition: all 0.25s ease;
+}
+
+.navbar-link:hover {
+    transform: translateY(-1.5px);
+    color: rgb(200, 200, 200);
+}
+
+@media (max-width: 1200px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar-left, .navbar-right {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .navbar-right {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 15px;
+    }
+
+    .navbar-left, .navbar-right {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 8px;
+    }
+
+    .navbar-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navbar-link {
+        font-size: clamp(14px, 4vw, 18px);
+    }
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.card {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.20),
+        rgba(255, 255, 255, 0.05)
+    );
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 500px; 
+    width: 90%;       
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: 0.35s ease;
+    margin-top: 10vh;
+}
+
+.card:hover {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.322),
+            rgba(255, 255, 255, 0.137));
+    transition: 0.35s ease;
+}
+
+.card-logo {
+    width: 80px;
+    height: 70px;
+    margin: 0 auto 25px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.card-title {
+    margin-bottom: 8px;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    font-size: clamp(1.5rem, 2vw, 1.8rem); 
+}
+
+.card-subtitle {
+    margin-bottom: 25px;
+    color: #f4f4f4;
+    opacity: 0.9;
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
+
+.email-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(0, 0, 0, 0.63);
+    backdrop-filter: blur(5px);
+    color: #000;
+    font-family: "TikTok Sans", sans-serif;
+    font-size: clamp(14px, 1.2vw, 16px);
+}
+
+.email-input:focus{
+    background-color:rgba(255, 255, 255, 0.075) ;
+    border-color: #fffffff1;
+    outline: none;
+}
+
+
+.subscribe-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(209, 209, 209);
+    color: #2c2c2c;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    font-family: "TikTok Sans", sans-serif;
+    font-size: clamp(14px, 1.2vw, 16px);
+}
+
+.subscribe-button:hover {
+    background: rgb(255, 255, 255);
+    transform: translateY(-2px);
+    color: #000;
+}
+
+
+
+.card-footer {
+    margin-top: 25px;
+    font-size: clamp(10px, 1vw, 12px);
+    color: #eee;
+    opacity: 0.8;
+}
+
+.card-footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #eee;
+    opacity: 0.8;
+}
+
+@media (max-width: 1200px) {
+    .card {
+        max-width: 500px;
+        padding: 35px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .card {
+        max-width: 90%;
+        padding: 25px;
+        margin-top: 8vh;
+    }
+
+    .card-title {
+        font-size: 1.5rem;
+    }
+
+    .card-subtitle {
+        font-size: 1rem;
+    }
+
+    .email-input, .subscribe-button {
+        font-size: 14px;
+    }
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    margin: 40px 20px 20px 20px;
+    border-top: 1px solid #ccc;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.15),
+        rgba(255, 255, 255, 0.05)
+    );
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    position: fixed;      
+    bottom: 0;           
+    left: 0;              
+    width: 98.5%;           
+    z-index: 999; 
+}
+.footer-left, .footer-center, .footer-right {
+    width: 33%;
+}
+
+.footer-text, .footer-legal {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #fff; 
+    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.footer-center {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.footer-social {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social:hover {
+    transform: translateY(-3px);
+    color: #f89d13;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-end;
+}
+
+.footer-legal {
+    text-decoration: none;
+    color: #fff;
+    font-size: 11px;
+    transition: color 0.3s ease;
+}
+
+.footer-legal:hover {
+    color: #f89d13;
+}
+
+@media (max-width: 1200px) {
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .footer-right {
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 15px;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-social {
+        font-size: 18px;
+    }
+
+    .footer-legal {
+        font-size: 12px;
+    }
+}
